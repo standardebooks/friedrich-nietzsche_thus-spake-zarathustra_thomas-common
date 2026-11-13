@@ -60,7 +60,7 @@
 		<dc:source>https://www.google.com/books/edition/The_Complete_Works_of_Friedrich_Nietzsch/0Tg4AAAAYAAJ</dc:source>
 		<meta property="schema:wordCount">90981</meta>
 		<meta property="schema:educationalLevel">72.56</meta>
-		<link href="https://en.wikipedia.org/wiki/Thus_Spake_Zarathustra" rel="schema:sameAs"/>
+		<link href="https://en.wikipedia.org/wiki/Thus_Spoke_Zarathustra" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
 		<link href="https://github.com/standardebooks/friedrich-nietzsche_thus-spake-zarathustra_thomas-common" refines="#vcs-repository" rel="schema:codeRepository"/>
